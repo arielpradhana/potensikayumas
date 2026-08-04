@@ -293,10 +293,10 @@ export default function Home() {
               <div className="text-center">
                 <p className="text-white font-semibold">Desa Kayumas</p>
                 <p className="text-white/50 text-xs mt-1">Kec. Arjasa · Kab. Situbondo · Jawa Timur</p>
-                <p className="text-white/35 text-xs mt-0.5">7°33′S 114°03′E · ±700 mdpl</p>
+                <p className="text-white/35 text-xs mt-0.5">7°54′26″S 114°08′60″E · ±700–1600 mdpl</p>
               </div>
               <a
-                href="https://maps.google.com"
+                href="https://www.google.com/maps/search/?api=1&query=Desa+Kayumas+Situbondo"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs text-[#C49A2F] border border-[#C49A2F]/40 px-5 py-2 rounded-full hover:bg-[#C49A2F]/10 transition-colors"

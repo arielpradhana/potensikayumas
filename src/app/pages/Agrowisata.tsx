@@ -7,8 +7,8 @@ const HERO_BG =
 
 const TIPS = [
   { Icon: Clock, label: "Waktu Terbaik", text: "Pagi hari pukul 05.30–09.00 untuk panorama terbaik" },
-  { Icon: MapPin, label: "Lokasi", text: "Desa Kayumas, Kec. Arjasa, Situbondo — ±700 mdpl" },
-  { Icon: Users, label: "Kapasitas", text: "Maks. 20 orang per sesi untuk Panen Bersama" },
+  { Icon: MapPin, label: "Lokasi", text: "Desa Kayumas, Kec. Arjasa, Situbondo — ±700–1.600 mdpl" },
+  { Icon: Users, label: "Akses", text: "Dapat dijangkau kendaraan roda dua dan roda empat" },
 ];
 
 export default function Agrowisata() {
@@ -104,21 +104,18 @@ export default function Agrowisata() {
       <section className="bg-primary py-20">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="font-display italic text-primary-foreground font-black text-4xl md:text-5xl mb-5">
-            Siap berkunjung?
+            Yuk, Jelajahi Kayumas
           </h2>
           <p className="text-primary-foreground/70 text-sm leading-relaxed mb-8">
-            Hubungi kami untuk informasi lebih lanjut, reservasi, atau kunjungan rombongan.
-            Kami dengan senang hati membantu merencanakan kunjungan terbaik Anda ke Kayumas.
+            Dari camilan khas, kopi pilihan, hingga panorama alam yang menawan, semua potensi Desa Kayumas ada di sini. Jelajahi lebih dalam dan temukan cerita di balik setiap produk dan destinasinya.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
-            <a
-              href="https://wa.me/6281234567890"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/"
               className="bg-[#C49A2F] text-[#1A0E08] font-bold px-8 py-3.5 rounded-full hover:bg-[#D4AA3F] transition-all text-sm shadow-lg"
             >
-              Hubungi via WhatsApp
-            </a>
+              Kembali ke Beranda
+            </Link>
             <Link
               to="/katalog"
               className="border-2 border-primary-foreground/40 text-primary-foreground font-medium px-8 py-3.5 rounded-full hover:bg-primary-foreground/10 transition-all text-sm"
