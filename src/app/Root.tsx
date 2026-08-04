@@ -54,7 +54,7 @@ function Navbar() {
             Kayumas
           </span>
           <span className="text-[9px] text-white/50 tracking-[0.22em] uppercase">
-            potensikayumas.com
+            potensikayumas.web.id
           </span>
         </Link>
 
@@ -122,7 +122,7 @@ function Footer() {
               Situbondo. Dikembangkan melalui program KKN Universitas Jember 2026.
             </p>
             <div className="mt-6 inline-block bg-[#1D4A2B] text-[#C49A2F] text-xs font-bold px-4 py-1.5 rounded-full tracking-widest">
-              potensikayumas.com
+              potensikayumas.web.id
             </div>
           </div>
 

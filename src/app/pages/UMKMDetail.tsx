@@ -126,7 +126,7 @@ export default function UMKMDetail() {
             <div className="flex flex-col gap-3">
               {product.whatsapp && (
                 <a
-                  href={`https://wa.me/${product.whatsapp}?text=Halo%20${encodeURIComponent(product.owner)}%2C%20saya%20tertarik%20dengan%20produk%20${encodeURIComponent(product.name)}%20yang%20saya%20lihat%20di%20potensikayumas.com`}
+                  href={`https://wa.me/${product.whatsapp}?text=Halo%20${encodeURIComponent(product.owner)}%2C%20saya%20tertarik%20dengan%20produk%20${encodeURIComponent(product.name)}%20yang%20saya%20lihat%20di%20potensikayumas.web.id`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 bg-[#25D366] text-white font-bold py-4 rounded-full hover:bg-[#20BD5A] transition-colors shadow-md"
